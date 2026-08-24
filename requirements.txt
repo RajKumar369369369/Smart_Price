@@ -1,0 +1,9 @@
+pyspark==3.5.0
+kafka-python==2.0.2
+pandas==2.1.0
+fastapi==0.103.1
+uvicorn==0.23.2
+psycopg2-binary==2.9.7
+sqlalchemy==2.0.20
+streamlit==1.26.0
+pyarrow==13.0.0
